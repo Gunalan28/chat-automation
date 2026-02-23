@@ -1,0 +1,5 @@
+node_modules
+chatgpt_session
+.env
+*.log
+package-lock.json

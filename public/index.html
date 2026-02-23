@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Browser Automation Chatbot | GunAI</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="app-container">
+        <header>
+            <div class="logo">
+                <span class="logo-icon">💬</span>
+                <h1>ChatGPT Proxy</h1>
+            </div>
+            <div id="status-indicator" class="status">
+                <span class="pulse"></span>
+                <span id="status-text">Ready</span>
+            </div>
+        </header>
+
+        <main id="chat-window">
+            <div class="welcome-message">
+                <h2>Chat with real ChatGPT through your UI</h2>
+                <p>Type any message. We will use browser automation to ask ChatGPT for you.</p>
+                <div class="warning-box">
+                    <strong>Note:</strong> Make sure you are logged into ChatGPT in the automated browser window.
+                </div>
+            </div>
+            <div id="messages"></div>
+            <div id="typing-indicator" class="message bot hidden">
+                <div class="typing-dots">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <div class="input-container">
+                <input type="text" id="user-input" placeholder="Ask anything..."
+                    autocomplete="off">
+                <button id="send-btn">
+                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M22 2L11 13M22 2L15 22L11 13M11 13L2 9L22 2" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                </button>
+            </div>
+            <p class="disclaimer">BrowserBot executes real actions in a live browser window.</p>
+        </footer>
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
